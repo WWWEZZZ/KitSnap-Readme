@@ -1,5 +1,7 @@
 # KitSnap
 
+The source code for this application is currently undergoing a security and IP audit prior to public release, as it is actively being tested in a live commercial MEP environment. A full architectural breakdown is provided below, and a live demonstration is available upon request.
+
 **Headless Chain-of-Custody & Asset Tracker for MEP Contractors**
 
 KitSnap is an ultra-lean, Progressive Web App (PWA) designed to track the real-time custody of high-value mechanical and electrical assets (e.g., core drills, test instruments, shared fleet vans). It completely removes the friction of legacy inventory management by turning physical QR stickers into instant digital claim tokens.
